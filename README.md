@@ -7,21 +7,21 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmermehmood7007/" target="_blank">
+  <a href="https://www.linkedin.com/in/ahmermehmood680/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge"/>
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:ahmermehmood707@gmail.com">
+  <a href="mailto:ahmermehmood680@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://wa.me/923334408596" target="_blank">
+  <a href="https://wa.me/923075893362" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahmermehmood7007&label=Profile%20Views&color=4169E1&style=for-the-badge" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=ahmermehmood680&label=Profile%20Views&color=4169E1&style=for-the-badge" alt="Profile views"/>
 </p>
 
 ---
@@ -135,15 +135,15 @@ Assessment of default risk and borrower behavior across loan categories.
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmermehmood7007/" target="_blank">
+  <a href="https://www.linkedin.com/in/ahmermehmood680/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge"/>
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:ahmermehmood707@gmail.com">
+  <a href="mailto:ahmermehmood680@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://wa.me/923334408596" target="_blank">
+  <a href="https://wa.me/923075893362" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge"/>
   </a>
 </p>
@@ -152,7 +152,7 @@ Assessment of default risk and borrower behavior across loan categories.
 
 ## 📊 GitHub Statistics
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmermehmood7007&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=ahmermehmood680&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 ---
