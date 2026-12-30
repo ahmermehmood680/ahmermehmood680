@@ -1,4 +1,4 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F3D4C,100:4169E1&height=200&section=header&text=Ahmer%20Mehmood&fontColor=ffffff&fontSize=52&desc=Data%20Analyst%20%7C%20SQL%20%7C%20Python%20%7C%20Power%20BI&descAlignY=62" alt="Ahmer Mehmood, Data Analyst"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F3D4C,100:4169E1&height=240&section=header&text=Ahmer%20Mehmood&fontColor=ffffff&fontSize=52&fontAlignY=34&desc=Data%20Analyst%20%7C%20SQL%20%7C%20Python%20%7C%20Power%20BI&descAlignY=60" alt="Ahmer Mehmood, Data Analyst"/></p>
 
 <h3 align="center">Turning Raw Data into Clear, Useful Insights</h3>
 
@@ -34,7 +34,20 @@ My projects use sample and simulated datasets to practise real analyst tasks.
 
 ## 🛠️ Tech Stack
 
-<p align="center"><img src="https://skillicons.dev/icons?i=postgres,python,git,github,vscode&theme=dark" alt="PostgreSQL, Python, Git, GitHub, VS Code"/></p>
+<p align="center">
+<a href="https://www.postgresql.org/download/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="52" alt="PostgreSQL"/></a>
+<a href="https://www.python.org/downloads/" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" height="52" alt="Python"/></a>
+<a href="https://git-scm.com/downloads" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="52" alt="Git"/></a>
+<a href="https://docs.github.com/en/get-started" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="52" alt="GitHub"/></a>
+<a href="https://code.visualstudio.com/download" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="52" alt="VS Code"/></a>
+</p>
+<p align="center">
+<a href="https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI"/></a>
+<a href="https://support.microsoft.com/en-us/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel"/></a>
+<a href="https://www.pgadmin.org/download/"><img src="https://img.shields.io/badge/pgAdmin-336791?style=for-the-badge" alt="pgAdmin"/></a>
+<a href="https://pandas.pydata.org/docs/getting_started/"><img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge" alt="pandas"/></a>
+<a href="https://jupyter.org/install"><img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge" alt="Jupyter"/></a>
+</p>
 
 | Area | Skills |
 |---|---|
@@ -117,11 +130,11 @@ Relevant courses: Database Management Systems, Database Administration, Data Min
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmermehmood680&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
+  <a href="https://github.com/ahmermehmood680?tab=repositories"><img src="https://img.shields.io/badge/Browse_All_My_Projects-0F3D4C?logo=github&style=for-the-badge" alt="Browse all my projects"/></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmermehmood680&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmermehmood680&theme=tokyonight" alt="Repositories by language"/>
 </p>
 
 ---
